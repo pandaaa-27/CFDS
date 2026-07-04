@@ -82,9 +82,3 @@ ax.grid(True, linestyle="--", alpha=0.5)
 # Renderizar gráfico en Streamlit
 st.pyplot(fig)
 
-st.markdown("""
----
-### Instrucciones para ejecutarlo localmente:
-1. Instala las librerías necesarias ejecutando en tu terminal:
-   ```bash
-   pip install streamlit numpy matplotlib
